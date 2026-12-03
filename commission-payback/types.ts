@@ -16,6 +16,13 @@ export type Delegation = {
   formattedValue: string;
 };
 
+export type ValidatorEpochInfo = {
+  epoch: string;
+  validator_address: string;
+  voting_power: string;
+  commission_rate: string;
+};
+
 export type Creamies = {
   address: string;
   owner: string;

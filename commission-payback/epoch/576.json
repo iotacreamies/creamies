@@ -1,0 +1,1955 @@
+{
+  "epochCommission": 3.16,
+  "paybackData": [
+    {
+      "delegation": {
+        "address": "0x4107be30f0fae9e7df472af451834a197f5ee587d813cfce7ddd8e10a3eea6ff",
+        "activationEpoch": 343,
+        "value": 59901048870240,
+        "formattedValue": "59.901K IOTA"
+      },
+      "reward": 22163753552.449802,
+      "formattedReward": "22.1638 IOTA",
+      "commission": 720865500,
+      "formattedCommission": "0.7209 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 549,
+        "value": 676563030330,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 234541289.77959973,
+      "formattedReward": "0.2345 IOTA",
+      "commission": 7628343,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 550,
+        "value": 690300000304,
+        "formattedValue": "690.3 IOTA"
+      },
+      "reward": 239227350.5500176,
+      "formattedReward": "0.2392 IOTA",
+      "commission": 7780755,
+      "formattedCommission": "0.0078 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 344,
+        "value": 2000000000000,
+        "formattedValue": "2K IOTA"
+      },
+      "reward": 739786692.9746449,
+      "formattedReward": "0.7398 IOTA",
+      "commission": 24061208,
+      "formattedCommission": "0.0241 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 545,
+        "value": 658461830308,
+        "formattedValue": "658.4618 IOTA"
+      },
+      "reward": 228553871.39795074,
+      "formattedReward": "0.2286 IOTA",
+      "commission": 7433605,
+      "formattedCommission": "0.0074 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x2c855555aed9b55d496faf793f0e0eb6e11a78b244a1476bc09e2ea7f0363026",
+        "activationEpoch": 571,
+        "value": 532693000000000,
+        "formattedValue": "532.693K IOTA"
+      },
+      "reward": 183386320050.52557,
+      "formattedReward": "183.3863 IOTA",
+      "commission": 5964552484,
+      "formattedCommission": "5.9646 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 534,
+        "value": 3000000000000,
+        "formattedValue": "3K IOTA"
+      },
+      "reward": 1044930614.0095357,
+      "formattedReward": "1.0449 IOTA",
+      "commission": 33985869,
+      "formattedCommission": "0.034 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 568,
+        "value": 622995755702,
+        "formattedValue": "622.9958 IOTA"
+      },
+      "reward": 214675845.61990532,
+      "formattedReward": "0.2147 IOTA",
+      "commission": 6982229,
+      "formattedCommission": "0.007 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 534,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1393240818.679381,
+      "formattedReward": "1.3932 IOTA",
+      "commission": 45314492,
+      "formattedCommission": "0.0453 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 555,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1384006000.6910088,
+      "formattedReward": "1.384 IOTA",
+      "commission": 45014134,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xf4d7a993a36e728cbe758c1068cfea1b85f44ce54c17de68768eb3cd011abdfe",
+        "activationEpoch": 362,
+        "value": 313653000000000,
+        "formattedValue": "313.653K IOTA"
+      },
+      "reward": 115358515269.34323,
+      "formattedReward": "115.3585 IOTA",
+      "commission": 3751980620,
+      "formattedCommission": "3.752 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 556,
+        "value": 667481750448,
+        "formattedValue": "667.4818 IOTA"
+      },
+      "reward": 230877048.7680582,
+      "formattedReward": "0.2309 IOTA",
+      "commission": 7509165,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 555,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1384006000.6910088,
+      "formattedReward": "1.384 IOTA",
+      "commission": 45014134,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 566,
+        "value": 622995968838,
+        "formattedValue": "622.996 IOTA"
+      },
+      "reward": 214809665.2410443,
+      "formattedReward": "0.2148 IOTA",
+      "commission": 6986581,
+      "formattedCommission": "0.007 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 555,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1384006000.6910088,
+      "formattedReward": "1.384 IOTA",
+      "commission": 45014134,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4049000000000,
+        "formattedValue": "4.049K IOTA"
+      },
+      "reward": 1413418406.4986567,
+      "formattedReward": "1.4134 IOTA",
+      "commission": 45970758,
+      "formattedCommission": "0.046 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 369,
+        "value": 50000000000000,
+        "formattedValue": "50K IOTA"
+      },
+      "reward": 18349592858.50292,
+      "formattedReward": "18.3496 IOTA",
+      "commission": 596811745,
+      "formattedCommission": "0.5968 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 556,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1383570703.5471652,
+      "formattedReward": "1.3836 IOTA",
+      "commission": 44999976,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1396313565.3234446,
+      "formattedReward": "1.3963 IOTA",
+      "commission": 45414431,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x6bb4d954d9aff09977a9c4c6ec0b86857e34d1b76b9dd8855e108e3fde0e249c",
+        "activationEpoch": 448,
+        "value": 650000000000000,
+        "formattedValue": "650K IOTA"
+      },
+      "reward": 232673411319.2986,
+      "formattedReward": "232.6734 IOTA",
+      "commission": 7567591591,
+      "formattedCommission": "7.5676 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 456,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3570430055.918998,
+      "formattedReward": "3.5704 IOTA",
+      "commission": 116126532,
+      "formattedCommission": "0.1161 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 564,
+        "value": 737087000353,
+        "formattedValue": "737.087 IOTA"
+      },
+      "reward": 254310090.8074087,
+      "formattedReward": "0.2543 IOTA",
+      "commission": 8271314,
+      "formattedCommission": "0.0083 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 562,
+        "value": 672014720282,
+        "formattedValue": "672.0147 IOTA"
+      },
+      "reward": 232007361.49255937,
+      "formattedReward": "0.232 IOTA",
+      "commission": 7545928,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 342,
+        "value": 2000000000000,
+        "formattedValue": "2K IOTA"
+      },
+      "reward": 740237689.861224,
+      "formattedReward": "0.7402 IOTA",
+      "commission": 24075877,
+      "formattedCommission": "0.0241 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 537,
+        "value": 645047000220,
+        "formattedValue": "645.047 IOTA"
+      },
+      "reward": 224460657.3639778,
+      "formattedReward": "0.2245 IOTA",
+      "commission": 7300475,
+      "formattedCommission": "0.0073 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 552,
+        "value": 672014720139,
+        "formattedValue": "672.0147 IOTA"
+      },
+      "reward": 232743156.35674435,
+      "formattedReward": "0.2327 IOTA",
+      "commission": 7569860,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 558,
+        "value": 676563030364,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 233871219.71616358,
+      "formattedReward": "0.2339 IOTA",
+      "commission": 7606549,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 554,
+        "value": 667481750414,
+        "formattedValue": "667.4818 IOTA"
+      },
+      "reward": 231022308.44734174,
+      "formattedReward": "0.231 IOTA",
+      "commission": 7513890,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 345,
+        "value": 500000000000,
+        "formattedValue": "500 IOTA"
+      },
+      "reward": 184889243.7719174,
+      "formattedReward": "0.1849 IOTA",
+      "commission": 6013434,
+      "formattedCommission": "0.006 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 574,
+        "value": 614282633597,
+        "formattedValue": "614.2826 IOTA"
+      },
+      "reward": 211277928.36924022,
+      "formattedReward": "0.2113 IOTA",
+      "commission": 6871713,
+      "formattedCommission": "0.0069 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3706940208.740988,
+      "formattedReward": "3.7069 IOTA",
+      "commission": 120566460,
+      "formattedCommission": "0.1206 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 537,
+        "value": 111180000000000,
+        "formattedValue": "111.18K IOTA"
+      },
+      "reward": 38687934177.22383,
+      "formattedReward": "38.6879 IOTA",
+      "commission": 1258306583,
+      "formattedCommission": "1.2583 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 342,
+        "value": 2000000000000,
+        "formattedValue": "2K IOTA"
+      },
+      "reward": 740237689.861224,
+      "formattedReward": "0.7402 IOTA",
+      "commission": 24075877,
+      "formattedCommission": "0.0241 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 449,
+        "value": 11000000000000,
+        "formattedValue": "11K IOTA"
+      },
+      "reward": 3936243989.097468,
+      "formattedReward": "3.9362 IOTA",
+      "commission": 128024456,
+      "formattedCommission": "0.128 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 369,
+        "value": 40000000000000,
+        "formattedValue": "40K IOTA"
+      },
+      "reward": 14679674286.802334,
+      "formattedReward": "14.6797 IOTA",
+      "commission": 477449396,
+      "formattedCommission": "0.4774 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 50000000000000,
+        "formattedValue": "50K IOTA"
+      },
+      "reward": 18534701043.704937,
+      "formattedReward": "18.5347 IOTA",
+      "commission": 602832300,
+      "formattedCommission": "0.6028 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 555,
+        "value": 667481750420,
+        "formattedValue": "667.4818 IOTA"
+      },
+      "reward": 230949686.98325458,
+      "formattedReward": "0.2309 IOTA",
+      "commission": 7511528,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xfbe0225e634316784287cdfc3950442a17e6f064c932f78f98c4b6e01fd903b1",
+        "activationEpoch": 565,
+        "value": 418543528902189,
+        "formattedValue": "418.5435K IOTA"
+      },
+      "reward": 144359234459.88773,
+      "formattedReward": "144.3592 IOTA",
+      "commission": 4695215163,
+      "formattedCommission": "4.6952 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1396313565.3234446,
+      "formattedReward": "1.3963 IOTA",
+      "commission": 45414431,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 547,
+        "value": 662964120331,
+        "formattedValue": "662.9641 IOTA"
+      },
+      "reward": 229971934.6448156,
+      "formattedReward": "0.23 IOTA",
+      "commission": 7479727,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 456,
+        "value": 553000000000,
+        "formattedValue": "553 IOTA"
+      },
+      "reward": 197444782.0923206,
+      "formattedReward": "0.1974 IOTA",
+      "commission": 6421797,
+      "formattedCommission": "0.0064 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x8273ce5a6969348f393d7089f12d7e378a0e992a2d586e04ca2084e58e8ebc30",
+        "activationEpoch": 224,
+        "value": 430914000000000,
+        "formattedValue": "430.914K IOTA"
+      },
+      "reward": 165576126108.9393,
+      "formattedReward": "165.5761 IOTA",
+      "commission": 5385284432,
+      "formattedCommission": "5.3853 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 457,
+        "value": 413000000000,
+        "formattedValue": "413 IOTA"
+      },
+      "reward": 147412725.90216774,
+      "formattedReward": "0.1474 IOTA",
+      "commission": 4794528,
+      "formattedCommission": "0.0048 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 474,
+        "value": 9845000000000,
+        "formattedValue": "9.845K IOTA"
+      },
+      "reward": 3495133154.6232634,
+      "formattedReward": "3.4951 IOTA",
+      "commission": 113677536,
+      "formattedCommission": "0.1137 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xb429bcaaca330508b2cdc1a12b06c7c16e46de3b32e43952d3db77422f360118",
+        "activationEpoch": 213,
+        "value": 2400000000000,
+        "formattedValue": "2.4K IOTA"
+      },
+      "reward": 925593554.2347987,
+      "formattedReward": "0.9256 IOTA",
+      "commission": 30104488,
+      "formattedCommission": "0.0301 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 343,
+        "value": 500000000000,
+        "formattedValue": "500 IOTA"
+      },
+      "reward": 185003050.61821035,
+      "formattedReward": "0.185 IOTA",
+      "commission": 6017135,
+      "formattedCommission": "0.006 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xa64067969df6d9332df9d85a4ddd678297acfe2a19279892754c167c421c97d6",
+        "activationEpoch": 498,
+        "value": 4600000000000,
+        "formattedValue": "4.6K IOTA"
+      },
+      "reward": 1620652761.5185864,
+      "formattedReward": "1.6207 IOTA",
+      "commission": 52710957,
+      "formattedCommission": "0.0527 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x56f1542f2fec86a45238a34f9fb30ef6ebf26539579d12243fa0b78bed7cc72a",
+        "activationEpoch": 487,
+        "value": 58000000000000,
+        "formattedValue": "58K IOTA"
+      },
+      "reward": 20506386706.846565,
+      "formattedReward": "20.5064 IOTA",
+      "commission": 666960434,
+      "formattedCommission": "0.667 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x68e0eb970fc80248b55ff605a303c9ac3d40157d2dceab04d15d09e6054bb489",
+        "activationEpoch": 426,
+        "value": 1161000000000,
+        "formattedValue": "1.161K IOTA"
+      },
+      "reward": 418479468.8252986,
+      "formattedReward": "0.4185 IOTA",
+      "commission": 13610844,
+      "formattedCommission": "0.0136 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x68e0eb970fc80248b55ff605a303c9ac3d40157d2dceab04d15d09e6054bb489",
+        "activationEpoch": 301,
+        "value": 1276183000000000,
+        "formattedValue": "1.2762M IOTA"
+      },
+      "reward": 478429207334.6998,
+      "formattedReward": "478.4292 IOTA",
+      "commission": 15560681498,
+      "formattedCommission": "15.5607 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 559,
+        "value": 676563030441,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 233797637.92105454,
+      "formattedReward": "0.2338 IOTA",
+      "commission": 7604156,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 391,
+        "value": 40000000000000,
+        "formattedValue": "40K IOTA"
+      },
+      "reward": 14578412246.684011,
+      "formattedReward": "14.5784 IOTA",
+      "commission": 474155896,
+      "formattedCommission": "0.4742 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1396313565.3234446,
+      "formattedReward": "1.3963 IOTA",
+      "commission": 45414431,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 446,
+        "value": 20000000000000,
+        "formattedValue": "20K IOTA"
+      },
+      "reward": 7163697110.29724,
+      "formattedReward": "7.1637 IOTA",
+      "commission": 232995827,
+      "formattedCommission": "0.233 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 569,
+        "value": 622995750402,
+        "formattedValue": "622.9958 IOTA"
+      },
+      "reward": 214608747.92718226,
+      "formattedReward": "0.2146 IOTA",
+      "commission": 6980047,
+      "formattedCommission": "0.007 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x68e0eb970fc80248b55ff605a303c9ac3d40157d2dceab04d15d09e6054bb489",
+        "activationEpoch": 308,
+        "value": 334188000000000,
+        "formattedValue": "334.188K IOTA"
+      },
+      "reward": 125010699419.15977,
+      "formattedReward": "125.0107 IOTA",
+      "commission": 4065913300,
+      "formattedCommission": "4.0659 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 348,
+        "value": 500000000000,
+        "formattedValue": "500 IOTA"
+      },
+      "reward": 184718371.51451766,
+      "formattedReward": "0.1847 IOTA",
+      "commission": 6007876,
+      "formattedCommission": "0.006 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 538,
+        "value": 645047000285,
+        "formattedValue": "645.047 IOTA"
+      },
+      "reward": 224390268.5368443,
+      "formattedReward": "0.2244 IOTA",
+      "commission": 7298186,
+      "formattedCommission": "0.0073 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 551,
+        "value": 681126680253,
+        "formattedValue": "681.1267 IOTA"
+      },
+      "reward": 235973354.6375719,
+      "formattedReward": "0.236 IOTA",
+      "commission": 7674920,
+      "formattedCommission": "0.0077 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x6bb4d954d9aff09977a9c4c6ec0b86857e34d1b76b9dd8855e108e3fde0e249c",
+        "activationEpoch": 448,
+        "value": 650000000000000,
+        "formattedValue": "650K IOTA"
+      },
+      "reward": 232673411319.2986,
+      "formattedReward": "232.6734 IOTA",
+      "commission": 7567591591,
+      "formattedCommission": "7.5676 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x82877576648ebfdc7c56c94f63ad890412e52663a08b1d62a7a527807a1916e0",
+        "activationEpoch": 509,
+        "value": 102000000000,
+        "formattedValue": "102 IOTA"
+      },
+      "reward": 35810500.95904665,
+      "formattedReward": "0.0358 IOTA",
+      "commission": 1164719,
+      "formattedCommission": "0.0012 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 567,
+        "value": 622995750311,
+        "formattedValue": "622.9958 IOTA"
+      },
+      "reward": 214742701.6409617,
+      "formattedReward": "0.2147 IOTA",
+      "commission": 6984403,
+      "formattedCommission": "0.007 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x68e0eb970fc80248b55ff605a303c9ac3d40157d2dceab04d15d09e6054bb489",
+        "activationEpoch": 305,
+        "value": 116327000000000,
+        "formattedValue": "116.327K IOTA"
+      },
+      "reward": 43555386869.23442,
+      "formattedReward": "43.5554 IOTA",
+      "commission": 1416618158,
+      "formattedCommission": "1.4166 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x4107be30f0fae9e7df472af451834a197f5ee587d813cfce7ddd8e10a3eea6ff",
+        "activationEpoch": 396,
+        "value": 299565669957229,
+        "formattedValue": "299.5657K IOTA"
+      },
+      "reward": 109010520227.60663,
+      "formattedReward": "109.0105 IOTA",
+      "commission": 3545515113,
+      "formattedCommission": "3.5455 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 500000000000,
+        "formattedValue": "500 IOTA"
+      },
+      "reward": 185347010.43704936,
+      "formattedReward": "0.1853 IOTA",
+      "commission": 6028323,
+      "formattedCommission": "0.006 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 561,
+        "value": 676563030398,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 233650643.45746127,
+      "formattedReward": "0.2337 IOTA",
+      "commission": 7599375,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 534,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1393240818.679381,
+      "formattedReward": "1.3932 IOTA",
+      "commission": 45314492,
+      "formattedCommission": "0.0453 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 392,
+        "value": 40000000000000,
+        "formattedValue": "40K IOTA"
+      },
+      "reward": 14573916785.586185,
+      "formattedReward": "14.5739 IOTA",
+      "commission": 474009683,
+      "formattedCommission": "0.474 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 541,
+        "value": 631770230298,
+        "formattedValue": "631.7702 IOTA"
+      },
+      "reward": 219565003.91985595,
+      "formattedReward": "0.2196 IOTA",
+      "commission": 7141246,
+      "formattedCommission": "0.0071 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 380,
+        "value": 20000000000000,
+        "formattedValue": "20K IOTA"
+      },
+      "reward": 7314754761.9344,
+      "formattedReward": "7.3148 IOTA",
+      "commission": 237908905,
+      "formattedCommission": "0.2379 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 546,
+        "value": 662964120319,
+        "formattedValue": "662.9641 IOTA"
+      },
+      "reward": 230043924.29328495,
+      "formattedReward": "0.23 IOTA",
+      "commission": 7482068,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 50000000000000,
+        "formattedValue": "50K IOTA"
+      },
+      "reward": 18534701043.704937,
+      "formattedReward": "18.5347 IOTA",
+      "commission": 602832300,
+      "formattedCommission": "0.6028 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 463,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3562549400.0876756,
+      "formattedReward": "3.5625 IOTA",
+      "commission": 115870217,
+      "formattedCommission": "0.1159 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 3900000000000,
+        "formattedValue": "3.9K IOTA"
+      },
+      "reward": 1361405726.1903586,
+      "formattedReward": "1.3614 IOTA",
+      "commission": 44279071,
+      "formattedCommission": "0.0443 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 444,
+        "value": 2400000000000,
+        "formattedValue": "2.4K IOTA"
+      },
+      "reward": 860181152.3560418,
+      "formattedReward": "0.8602 IOTA",
+      "commission": 27976981,
+      "formattedCommission": "0.028 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x549ee4f60b44f1ca5229e4d9d58ad3c3a491dfe5cbb848e65422a0a62e6943f5",
+        "activationEpoch": 214,
+        "value": 19048076149,
+        "formattedValue": "19.0481 IOTA"
+      },
+      "reward": 7342942.882104924,
+      "formattedReward": "0.0073 IOTA",
+      "commission": 238825,
+      "formattedCommission": "0.0002 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 573,
+        "value": 614282630368,
+        "formattedValue": "614.2826 IOTA"
+      },
+      "reward": 211343476.28293672,
+      "formattedReward": "0.2113 IOTA",
+      "commission": 6873845,
+      "formattedCommission": "0.0069 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xa556ad31b93e7810f93c768d2b9ad389a173680891e6effcd10bcd72c951ba92",
+        "activationEpoch": 215,
+        "value": 320000000000,
+        "formattedValue": "320 IOTA"
+      },
+      "reward": 123321859.1752085,
+      "formattedReward": "0.1233 IOTA",
+      "commission": 4010984,
+      "formattedCommission": "0.004 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x515ccc3656bb3226208c3638467cedfca2eace5ffdc3be2e80940703c90f911e",
+        "activationEpoch": 449,
+        "value": 100000000000000,
+        "formattedValue": "100K IOTA"
+      },
+      "reward": 35784036264.52244,
+      "formattedReward": "35.784 IOTA",
+      "commission": 1163858691,
+      "formattedCommission": "1.1639 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xff42c109f88d6742e6a85145c343bedf1bc0b03050330b5e508e48ec97479398",
+        "activationEpoch": 546,
+        "value": 426958502572133,
+        "formattedValue": "426.9585K IOTA"
+      },
+      "reward": 148151621530.9174,
+      "formattedReward": "148.1516 IOTA",
+      "commission": 4818560741,
+      "formattedCommission": "4.8186 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x6c97e714078e5d9313c164b0a9708dd6e268d37b818491fd5be8032c3281a1db",
+        "activationEpoch": 368,
+        "value": 112430000000000,
+        "formattedValue": "112.43K IOTA"
+      },
+      "reward": 41273663858.7949,
+      "formattedReward": "41.2737 IOTA",
+      "commission": 1342406207,
+      "formattedCommission": "1.3424 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 513,
+        "value": 3000000000000,
+        "formattedValue": "3K IOTA"
+      },
+      "reward": 1051919171.8559703,
+      "formattedReward": "1.0519 IOTA",
+      "commission": 34213168,
+      "formattedCommission": "0.0342 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 572,
+        "value": 614282630440,
+        "formattedValue": "614.2826 IOTA"
+      },
+      "reward": 211409009.99297956,
+      "formattedReward": "0.2114 IOTA",
+      "commission": 6875977,
+      "formattedCommission": "0.0069 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 391,
+        "value": 20000000000000,
+        "formattedValue": "20K IOTA"
+      },
+      "reward": 7289206123.342006,
+      "formattedReward": "7.2892 IOTA",
+      "commission": 237077948,
+      "formattedCommission": "0.2371 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3706940208.740988,
+      "formattedReward": "3.7069 IOTA",
+      "commission": 120566460,
+      "formattedCommission": "0.1206 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3706940208.740988,
+      "formattedReward": "3.7069 IOTA",
+      "commission": 120566460,
+      "formattedCommission": "0.1206 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1396313565.3234446,
+      "formattedReward": "1.3963 IOTA",
+      "commission": 45414431,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 534,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1393240818.679381,
+      "formattedReward": "1.3932 IOTA",
+      "commission": 45314492,
+      "formattedCommission": "0.0453 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1743190476.791893,
+      "formattedReward": "1.7432 IOTA",
+      "commission": 56696437,
+      "formattedCommission": "0.0567 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 565,
+        "value": 667481750167,
+        "formattedValue": "667.4818 IOTA"
+      },
+      "reward": 230220151.11019006,
+      "formattedReward": "0.2302 IOTA",
+      "commission": 7487800,
+      "formattedCommission": "0.0075 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 557,
+        "value": 672014720145,
+        "formattedValue": "672.0147 IOTA"
+      },
+      "reward": 232372076.67820013,
+      "formattedReward": "0.2324 IOTA",
+      "commission": 7557790,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 556,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1383570703.5471652,
+      "formattedReward": "1.3836 IOTA",
+      "commission": 44999976,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 463,
+        "value": 34000000000,
+        "formattedValue": "34 IOTA"
+      },
+      "reward": 12112667.960298097,
+      "formattedReward": "0.0121 IOTA",
+      "commission": 393958,
+      "formattedCommission": "0.0004 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 527,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1396313565.3234446,
+      "formattedReward": "1.3963 IOTA",
+      "commission": 45414431,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3706940208.740988,
+      "formattedReward": "3.7069 IOTA",
+      "commission": 120566460,
+      "formattedCommission": "0.1206 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x6328ef2e5b7c00b4d4e3674d50e12a67dc683a08fb37c5ad9cacde6fcc3bcc37",
+        "activationEpoch": 322,
+        "value": 46930000000000,
+        "formattedValue": "46.93K IOTA"
+      },
+      "reward": 17478619202.542446,
+      "formattedReward": "17.4786 IOTA",
+      "commission": 568483742,
+      "formattedCommission": "0.5685 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 291,
+        "value": 11000000000000,
+        "formattedValue": "11K IOTA"
+      },
+      "reward": 4136930310.248556,
+      "formattedReward": "4.1369 IOTA",
+      "commission": 134551682,
+      "formattedCommission": "0.1346 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1853470104.370494,
+      "formattedReward": "1.8535 IOTA",
+      "commission": 60283230,
+      "formattedCommission": "0.0603 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 457,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3569315397.146919,
+      "formattedReward": "3.5693 IOTA",
+      "commission": 116090278,
+      "formattedCommission": "0.1161 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 369,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3669918571.7005835,
+      "formattedReward": "3.6699 IOTA",
+      "commission": 119362349,
+      "formattedCommission": "0.1194 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 337,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3706940208.740988,
+      "formattedReward": "3.7069 IOTA",
+      "commission": 120566460,
+      "formattedCommission": "0.1206 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 542,
+        "value": 649503270237,
+        "formattedValue": "649.5033 IOTA"
+      },
+      "reward": 225656993.53257203,
+      "formattedReward": "0.2257 IOTA",
+      "commission": 7339385,
+      "formattedCommission": "0.0073 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 560,
+        "value": 676563030337,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 233723962.20654175,
+      "formattedReward": "0.2337 IOTA",
+      "commission": 7601760,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 555,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1384006000.6910088,
+      "formattedReward": "1.384 IOTA",
+      "commission": 45014134,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x515ccc3656bb3226208c3638467cedfca2eace5ffdc3be2e80940703c90f911e",
+        "activationEpoch": 449,
+        "value": 50000000000000,
+        "formattedValue": "50K IOTA"
+      },
+      "reward": 17892018132.26122,
+      "formattedReward": "17.892 IOTA",
+      "commission": 581929345,
+      "formattedCommission": "0.5819 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x515ccc3656bb3226208c3638467cedfca2eace5ffdc3be2e80940703c90f911e",
+        "activationEpoch": 449,
+        "value": 100000000000000,
+        "formattedValue": "100K IOTA"
+      },
+      "reward": 35784036264.52244,
+      "formattedReward": "35.784 IOTA",
+      "commission": 1163858691,
+      "formattedCommission": "1.1639 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 548,
+        "value": 676563030453,
+        "formattedValue": "676.563 IOTA"
+      },
+      "reward": 234615178.89018553,
+      "formattedReward": "0.2346 IOTA",
+      "commission": 7630746,
+      "formattedCommission": "0.0076 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 5000000000000,
+        "formattedValue": "5K IOTA"
+      },
+      "reward": 1743190476.791893,
+      "formattedReward": "1.7432 IOTA",
+      "commission": 56696437,
+      "formattedCommission": "0.0567 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 543,
+        "value": 645047000518,
+        "formattedValue": "645.047 IOTA"
+      },
+      "reward": 224038568.38866377,
+      "formattedReward": "0.224 IOTA",
+      "commission": 7286747,
+      "formattedCommission": "0.0073 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x515ccc3656bb3226208c3638467cedfca2eace5ffdc3be2e80940703c90f911e",
+        "activationEpoch": 449,
+        "value": 100000000000000,
+        "formattedValue": "100K IOTA"
+      },
+      "reward": 35784036264.52244,
+      "formattedReward": "35.784 IOTA",
+      "commission": 1163858691,
+      "formattedCommission": "1.1639 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x82877576648ebfdc7c56c94f63ad890412e52663a08b1d62a7a527807a1916e0",
+        "activationEpoch": 405,
+        "value": 116690000000000,
+        "formattedValue": "116.69K IOTA"
+      },
+      "reward": 42339649968.05471,
+      "formattedReward": "42.3396 IOTA",
+      "commission": 1377076896,
+      "formattedCommission": "1.3771 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 322,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3724402131.374909,
+      "formattedReward": "3.7244 IOTA",
+      "commission": 121134400,
+      "formattedCommission": "0.1211 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xb429bcaaca330508b2cdc1a12b06c7c16e46de3b32e43952d3db77422f360118",
+        "activationEpoch": 309,
+        "value": 1980000000000,
+        "formattedValue": "1.98K IOTA"
+      },
+      "reward": 740434967.0632027,
+      "formattedReward": "0.7404 IOTA",
+      "commission": 24082293,
+      "formattedCommission": "0.0241 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x710fd8a0ea744fa18c9eaa486bf83046412d346c158f0411b8eb8790a1e9ac88",
+        "activationEpoch": 444,
+        "value": 1000000000000,
+        "formattedValue": "1K IOTA"
+      },
+      "reward": 358408813.4816841,
+      "formattedReward": "0.3584 IOTA",
+      "commission": 11657075,
+      "formattedCommission": "0.0117 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 320,
+        "value": 10000000000000,
+        "formattedValue": "10K IOTA"
+      },
+      "reward": 3726717217.4360867,
+      "formattedReward": "3.7267 IOTA",
+      "commission": 121209697,
+      "formattedCommission": "0.1212 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x56f1542f2fec86a45238a34f9fb30ef6ebf26539579d12243fa0b78bed7cc72a",
+        "activationEpoch": 525,
+        "value": 55000000000000,
+        "formattedValue": "55K IOTA"
+      },
+      "reward": 19211507534.378044,
+      "formattedReward": "19.2115 IOTA",
+      "commission": 624845108,
+      "formattedCommission": "0.6248 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 539,
+        "value": 645047000308,
+        "formattedValue": "645.047 IOTA"
+      },
+      "reward": 224319954.50355476,
+      "formattedReward": "0.2243 IOTA",
+      "commission": 7295899,
+      "formattedCommission": "0.0073 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 540,
+        "value": 640606070108,
+        "formattedValue": "640.6061 IOTA"
+      },
+      "reward": 222705438.93507338,
+      "formattedReward": "0.2227 IOTA",
+      "commission": 7243388,
+      "formattedCommission": "0.0072 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0xf4d7a993a36e728cbe758c1068cfea1b85f44ce54c17de68768eb3cd011abdfe",
+        "activationEpoch": 506,
+        "value": 163318000000000,
+        "formattedValue": "163.318K IOTA"
+      },
+      "reward": 57392554773.60845,
+      "formattedReward": "57.3926 IOTA",
+      "commission": 1866665436,
+      "formattedCommission": "1.8667 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x9f42a9c0f071e960bd15be4e5c698468dbb91dc6d1f4b8f61a6445cb673c4b5b",
+        "activationEpoch": 369,
+        "value": 50000000000000,
+        "formattedValue": "50K IOTA"
+      },
+      "reward": 18349592858.50292,
+      "formattedReward": "18.3496 IOTA",
+      "commission": 596811745,
+      "formattedCommission": "0.5968 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 531,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1394552381.4335146,
+      "formattedReward": "1.3946 IOTA",
+      "commission": 45357150,
+      "formattedCommission": "0.0454 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 511,
+        "value": 5206000000000,
+        "formattedValue": "5.206K IOTA"
+      },
+      "reward": 1826587778.7831142,
+      "formattedReward": "1.8266 IOTA",
+      "commission": 59408895,
+      "formattedCommission": "0.0594 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 555,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1384006000.6910088,
+      "formattedReward": "1.384 IOTA",
+      "commission": 45014134,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x7d49a79ca16e3986b2221ee7bf93d9a34e2192517c7efea995b34f69615ee053",
+        "activationEpoch": 570,
+        "value": 627375320197,
+        "formattedValue": "627.3753 IOTA"
+      },
+      "reward": 216050161.13813964,
+      "formattedReward": "0.2161 IOTA",
+      "commission": 7026928,
+      "formattedCommission": "0.007 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 534,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1393240818.679381,
+      "formattedReward": "1.3932 IOTA",
+      "commission": 45314492,
+      "formattedCommission": "0.0453 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x5460167dbf8298bf3f79f7e729c29d34acccb129a8d552d85ab26b53cab07a39",
+        "activationEpoch": 556,
+        "value": 4000000000000,
+        "formattedValue": "4K IOTA"
+      },
+      "reward": 1383570703.5471652,
+      "formattedReward": "1.3836 IOTA",
+      "commission": 44999976,
+      "formattedCommission": "0.045 IOTA",
+      "didReceivePayback": false
+    },
+    {
+      "delegation": {
+        "address": "0x0ee4c80d32aa594427d899e80f0a3dc8228c98c7e443cced05af291a6f2a539f",
+        "activationEpoch": 533,
+        "value": 51200000000000,
+        "formattedValue": "51.2K IOTA"
+      },
+      "reward": 17839094889.176826,
+      "formattedReward": "17.8391 IOTA",
+      "commission": 580208042,
+      "formattedCommission": "0.5802 IOTA",
+      "didReceivePayback": false
+    }
+  ]
+}

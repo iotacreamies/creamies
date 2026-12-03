@@ -3,9 +3,10 @@ import {
   executePayback,
   getAllDelegations,
   getDataFromSystemState,
+  getHistoricCommission,
   getNFTCollectionOwners,
 } from "./util.js";
-import { mkdir, readFile, writeFile } from "fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "fs/promises";
 import { join } from "path";
 import type { EpochData } from "./types.js";
 
@@ -30,12 +31,21 @@ async function writeEpochFile(epoch: number, data: EpochData): Promise<void> {
   console.log(`Saved epoch/${epoch}.json`);
 }
 
+async function getLatestSavedEpoch(): Promise<number> {
+  const epochs = (await readdir(EPOCH_DIR))
+    .filter((f) => /^\d+\.json$/.test(f))
+    .map((f) => parseInt(f));
+  if (epochs.length === 0) {
+    throw new Error("No epoch files found");
+  }
+  return Math.max(...epochs);
+}
+
 async function run() {
   try {
     const { currentEpoch, validator } = await getDataFromSystemState();
     if (!validator) {
-      console.error("Couldn't find validator");
-      return;
+      throw new Error("Couldn't find validator");
     }
     console.log(`Current epoch: ${currentEpoch}`);
     console.log(`Validator: ${validator.name}`);
@@ -52,46 +62,62 @@ async function run() {
 
     console.log("NEW EPOCH FOUND! Running data retrieval mechanism now");
 
-    const prevEpochData = await readEpochFile(currentEpoch - 1);
-    const previousEpochCommission = prevEpochData?.epochCommission ?? 0;
-
-    const newEpochData: EpochData = {
-      epochCommission: Math.max(
-        parseFloat(validator.votingPower) / 100,
-        parseFloat(validator.commissionRate) / 100,
-      ),
-      paybackData: [],
-    };
+    const latestSavedEpoch = await getLatestSavedEpoch();
 
     const delegations = await getAllDelegations();
     console.log(`Number of delegations: ${delegations.length}`);
 
-    const eligibleDelegations = delegations.filter(
-      (d) => d.activationEpoch < currentEpoch - 1,
-    );
-    console.log(
-      `Delegations with rewards last epoch: ${eligibleDelegations.length}`,
-    );
-
     const owners = await getNFTCollectionOwners();
     console.log(`Found ${owners.length} unique owners of NFT collection`);
 
-    const delegationsWithNFTs = eligibleDelegations.filter((delegation) =>
-      owners.some((owner) => owner === delegation.address),
-    );
-    console.log(
-      `${delegationsWithNFTs.length} of ${eligibleDelegations.length} delegators own one or more of the desired NFTs and are therefore eligible for commission payback`,
-    );
+    // Also covers epochs that were missed because no run happened during them.
+    // For those, today's delegations and NFT owners are the best available data.
+    for (let epoch = latestSavedEpoch + 1; epoch <= currentEpoch; epoch++) {
+      const missed = epoch < currentEpoch;
+      if (missed) {
+        console.warn(`Catching up on missed epoch ${epoch}`);
+      }
 
-    await calculateRewardsAndCommission(
-      validator,
-      currentEpoch,
-      delegationsWithNFTs,
-      newEpochData,
-      previousEpochCommission,
-    );
+      const previousEpochCommission = (await readEpochFile(epoch - 1))
+        ?.epochCommission;
+      if (!previousEpochCommission) {
+        throw new Error(`Missing commission of epoch ${epoch - 1}`);
+      }
 
-    await writeEpochFile(currentEpoch, newEpochData);
+      const newEpochData: EpochData = {
+        epochCommission: missed
+          ? await getHistoricCommission(epoch)
+          : Math.max(
+              parseFloat(validator.votingPower) / 100,
+              parseFloat(validator.commissionRate) / 100,
+            ),
+        paybackData: [],
+      };
+
+      const eligibleDelegations = delegations.filter(
+        (d) => d.activationEpoch < epoch - 1,
+      );
+      console.log(
+        `Delegations with rewards in epoch ${epoch - 1}: ${eligibleDelegations.length}`,
+      );
+
+      const delegationsWithNFTs = eligibleDelegations.filter((delegation) =>
+        owners.some((owner) => owner === delegation.address),
+      );
+      console.log(
+        `${delegationsWithNFTs.length} of ${eligibleDelegations.length} delegators own one or more of the desired NFTs and are therefore eligible for commission payback`,
+      );
+
+      await calculateRewardsAndCommission(
+        validator,
+        epoch,
+        delegationsWithNFTs,
+        newEpochData,
+        previousEpochCommission,
+      );
+
+      await writeEpochFile(epoch, newEpochData);
+    }
 
     console.log("Running payback mechanism now");
     await executePayback(EPOCH_DIR);
@@ -99,6 +125,8 @@ async function run() {
     console.log("SUCCESS");
   } catch (error) {
     console.error("Error executing script:", error);
+    // Let the workflow show a failed run instead of a green one
+    process.exitCode = 1;
   }
 }
 

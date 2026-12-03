@@ -2,6 +2,7 @@ import {
   getFullnodeUrl,
   IotaClient,
   type IotaValidatorSummary,
+  type PaginatedEvents,
 } from "@iota/iota-sdk/client";
 import { graphURL, network, stakingPoolId, validatorAddress } from "./const.js";
 import { mkdir, readdir, readFile, writeFile } from "fs/promises";
@@ -11,6 +12,7 @@ import type {
   EpochData,
   GraphQLReturnStakes,
   PaybackEntry,
+  ValidatorEpochInfo,
 } from "./types.ts";
 import { NFTCollection } from "./nfts.js";
 import { graphQueryStakes } from "./graphql.js";
@@ -48,8 +50,10 @@ export const getAllDelegations = async () => {
     });
     const result = await response.json();
     if (result.errors) {
-      console.error("Error fetching data:", result.errors);
-      break;
+      clearInterval(intervalId);
+      throw new Error(
+        `Error fetching delegations: ${JSON.stringify(result.errors)}`,
+      );
     }
     const { nodes, pageInfo } = (result as GraphQLReturnStakes).data.objects;
     nodes.forEach((node) => {
@@ -113,6 +117,41 @@ export const getPoolRate = async (tableId: string, epoch: number) => {
   });
   const fields = (field.data?.content as any).fields.value.fields;
   return Number(fields.iota_amount) / Number(fields.pool_token_amount);
+};
+
+// Effective commission (in %) the validator had during a past epoch. The
+// ValidatorEpochInfoEventV1 with epoch N + 1 reports the values of epoch N.
+export const getHistoricCommission = async (epoch: number) => {
+  let cursor = null;
+  while (true) {
+    const page: PaginatedEvents = await iota.queryEvents({
+      query: {
+        MoveEventType: "0x3::validator_set::ValidatorEpochInfoEventV1",
+      },
+      cursor,
+      limit: 50,
+      order: "descending",
+    });
+    for (const event of page.data) {
+      const info = event.parsedJson as ValidatorEpochInfo;
+      if (parseInt(info.epoch) < epoch + 1) {
+        throw new Error(`No commission event found for epoch ${epoch}`);
+      }
+      if (
+        parseInt(info.epoch) === epoch + 1 &&
+        info.validator_address === validatorAddress
+      ) {
+        return Math.max(
+          parseFloat(info.voting_power) / 100,
+          parseFloat(info.commission_rate) / 100,
+        );
+      }
+    }
+    if (!page.hasNextPage) {
+      throw new Error(`No commission event found for epoch ${epoch}`);
+    }
+    cursor = page.nextCursor ?? null;
+  }
 };
 
 export const calculateRewardsAndCommission = async (
