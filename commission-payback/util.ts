@@ -35,10 +35,6 @@ export const getAllDelegations = async () => {
   let cursor = null;
   let hasNextPage = true;
   console.log("Starting delegator retrieval");
-  const intervalId = setInterval(
-    () => console.log(`Delegations found: ${delegations.length}`),
-    2000,
-  );
   while (hasNextPage) {
     const response: Response = await fetch(graphURL, {
       method: "POST",
@@ -50,7 +46,6 @@ export const getAllDelegations = async () => {
     });
     const result = await response.json();
     if (result.errors) {
-      clearInterval(intervalId);
       throw new Error(
         `Error fetching delegations: ${JSON.stringify(result.errors)}`,
       );
@@ -80,7 +75,6 @@ export const getAllDelegations = async () => {
     cursor = pageInfo.endCursor;
     hasNextPage = pageInfo.hasNextPage;
   }
-  clearInterval(intervalId);
   return delegations;
 };
 
@@ -102,9 +96,6 @@ export const getNFTCollectionOwners = async () => {
         owners.push(ownerAddr);
       }
     });
-    console.log(
-      `Fetched ${Math.min(i + batchSize, NFTCollection.length)} NFTs`,
-    );
   }
   return owners;
 };
@@ -174,7 +165,6 @@ export const calculateRewardsAndCommission = async (
   const growthFactor = exchangeRateNow / exchangeRatePrev;
 
   for (const dwc of delegationsWithNFTs) {
-    console.log(`New entry for epoch ${currentEpoch} ${dwc.address}`);
     let rateAtActivation = activationRateCache.get(dwc.activationEpoch);
     if (!rateAtActivation) {
       rateAtActivation = await getPoolRate(
@@ -226,21 +216,19 @@ export const executePayback = async (epochDir: string) => {
     const epochData: EpochData = JSON.parse(content);
     epochDataMap.set(file, epochData);
 
-    const epoch = file.replace(".json", "");
-    console.log(`Checking epoch ${epoch} for unpaid entries`);
+    let unpaidCount = 0;
+    let unpaidSum = 0;
     epochData.paybackData.forEach((delegationEntry) => {
-      const { commission, didReceivePayback, formattedCommission, delegation } =
-        delegationEntry;
+      const { commission, didReceivePayback, delegation } = delegationEntry;
       if (didReceivePayback) {
-        console.log(`Already paid: ${delegation.address} - ${formattedCommission}`);
         return;
       }
       if (commission === 0) {
-        console.log(`No commission entry: ${delegation.address} - ${formattedCommission}`);
         delegationEntry.didReceivePayback = true;
         dirtyFiles.add(file);
       } else if (commission > 0) {
-        console.log(`Unpaid entry! Adding to transaction: ${delegation.address} - ${formattedCommission}`);
+        unpaidCount++;
+        unpaidSum += Math.floor(commission);
         const amountInNanos = Math.floor(commission);
         const [coin] = tx.splitCoins(tx.gas, [tx.pure.u64(amountInNanos)]);
         tx.transferObjects([coin!], tx.pure.address(delegation.address));
@@ -248,9 +236,16 @@ export const executePayback = async (epochDir: string) => {
         dirtyFiles.add(file);
       }
     });
+    if (unpaidCount > 0) {
+      console.log(
+        `Epoch ${file.replace(".json", "")}: ${unpaidCount} unpaid entries, ${(unpaidSum / 1e9).toFixed(2)} IOTA`,
+      );
+    }
   }
 
-  if (paidDelegations.length > 0) {
+  if (paidDelegations.length === 0) {
+    console.log("Nothing to pay");
+  } else {
     try {
       console.log(`Executing ${paidDelegations.length} paybacks...`);
       const result = await iota.signAndExecuteTransaction({
