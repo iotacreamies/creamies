@@ -138,6 +138,9 @@ a.app:hover { transform: translateY(-3px); background: var(--panel-hover); box-s
 .app-text p { margin: 0; color: var(--muted); font-size: clamp(13px, 1.25vw, 16px); max-width: 40ch; }
 .app-soon { position: absolute; top: 14px; right: 14px; z-index: 1; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--muted); background: rgba(8, 40, 82, .32); border: 1px solid rgba(255, 255, 255, .16); }
 
+/* The validator's MAINNET badge is too small to read at its drawn size, on phones and wide screens alike */
+.app-art .v-badge { transform-origin: 100px 172px; transform: translateY(-4px) scale(1.45); }
+
 /* Not released yet */
 .app.off { cursor: default; }
 .app.off .app-art .art { filter: grayscale(1); opacity: .55; }
@@ -152,7 +155,6 @@ a.app:hover { transform: translateY(-3px); background: var(--panel-hover); box-s
   .app-text h2 { font-size: 18px; }
   .app-text p { font-size: 14px; line-height: 1.35; }
   a.app:hover { transform: none; }
-  .app-art .v-badge { transform-origin: 100px 172px; transform: translateY(-4px) scale(1.45); } /* MAINNET badge was too small to read on phones */
 }
 /* Animated tile scenes (Art.tsx). Elements rotate/scale around points in the 200×200 view box;
    ".fb" elements scale around their own centre instead. Slow, eased motion throughout. */
