@@ -27751,6 +27751,8 @@ html { background: #2f9ff0; } /* overscroll at the bottom shows the page colour 
   font-size: 11px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: #fff;
   background: rgba(8, 40, 82, .18); border: 1px solid rgba(255, 255, 255, .18);
 }
+.status-net { gap: 0 !important; padding-left: 8px !important; border-color: rgba(255, 255, 255, .45) !important; } /* clearer edge, so it looks as tall as the coloured status chip */
+.status-net img { display: block; height: 29px; width: auto; margin: -9px 3px -9px -4px; } /* IOTA logo; the SVG has wide empty margins */
 .status-chip i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, .5); }
 .status-committee { background: rgba(22, 182, 80, .38) !important; border-color: rgba(74, 222, 128, .45) !important; }
 .status-committee i { background: #4ade80; animation: tile-pulse 1.6s ease-out infinite; }
@@ -27760,9 +27762,9 @@ html { background: #2f9ff0; } /* overscroll at the bottom shows the page colour 
 .status-inactive i { background: #f87171; }
 .status-loading { color: var(--ink-2) !important; }
 .range { display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(8, 40, 82, .18); border: 1px solid rgba(255, 255, 255, .16); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .15); }
-.range button { border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font-family: inherit; font-size: 12px; font-weight: 600; padding: 5px 12px; cursor: pointer; white-space: nowrap; transition: color .15s, background .15s; }
+.range button { position: relative; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font-family: inherit; font-size: 12px; font-weight: 600; padding: 5px 12px; cursor: pointer; white-space: nowrap; transition: color .15s, background .15s; }
 .range button:hover:not(.on) { color: #fff; background: rgba(255, 255, 255, .08); }
-.range button.on { background: #e46fb2; color: #fff; text-shadow: 0 1px 1px rgba(90, 24, 64, .35); box-shadow: none; } /* pink a touch deeper than the charts, so white text stays readable */
+.range button.on { background: transparent; color: #fff; text-shadow: 0 1px 2px rgba(120, 20, 80, .3); box-shadow: none; } /* the melting thumb (GooThumb) draws the pink */ /* pink a touch deeper than the charts, so white text stays readable */
 @media (max-width: 520px) { .card-top { justify-content: center; } .range { flex: 1 1 100%; justify-content: space-between; } .range button { flex: 1; } }
 
 /* Stat tiles with a small chart: value, area chart, average line, hover read-out */

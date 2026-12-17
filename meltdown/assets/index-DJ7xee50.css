@@ -651,6 +651,14 @@
 .cr-brand span { line-height: 1.1; padding-left: 14px; border-left: 1px solid rgba(255, 255, 255, .45); font-size: 13px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #fff; white-space: nowrap; }
 .cr-brand span.cr-solo { padding-left: 0; border-left: 0; } /* app name alone, without logo */
 .cr-header-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+/* Centred variant (AppHeader center): start-page button left, logo | name in the middle, actions right – like the Kiosk */
+.cr-header-center { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); gap: 10px 20px; }
+.cr-header-center .cr-header-start { justify-self: start; display: flex; }
+.cr-header-center .cr-brand { justify-self: center; }
+.cr-header-center .cr-header-actions { justify-self: end; margin-left: 0; }
+@media (max-width: 640px) { .cr-header-center { grid-template-columns: auto 1fr auto; gap: 10px; } }
+@media (max-width: 400px) { .cr-header-center .cr-brand span { display: none; } } /* logo | name needs ~370 px next to both buttons */
+@media (max-width: 360px) { .cr-header-center { padding-left: 10px; padding-right: 10px; gap: 6px; } }
 .cr-header button[data-dapp-kit] { height: 44px; min-height: 0 !important; padding: 0 16px !important; border-radius: 999px !important; background: rgba(255, 255, 255, .14) !important; border: 1px solid rgba(255, 255, 255, .45) !important; box-shadow: none !important; transition: background .15s; }
 .cr-header button[data-dapp-kit]:hover { background: rgba(255, 255, 255, .22) !important; }
 .cr-header button[data-dapp-kit], .cr-header button[data-dapp-kit] * { color: #fff !important; font-size: 14px !important; font-weight: 600 !important; }
@@ -676,7 +684,7 @@
 /* The page itself scrolls (no inner scroll box): touch scrolling works in iOS Safari too,
    and its address bar can shrink as usual. */
 html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the page colour */
-._container_1r377_5 {
+._container_1fpff_5 {
     position: relative;
     min-height: 100vh;
     min-height: 100dvh;
@@ -688,152 +696,15 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     flex-direction: column;
 }
 
-._routesWrapper_1r377_17 {
+._routesWrapper_1fpff_17 {
     flex: 1;
     display: flex;
     flex-direction: column;
 }
-._routesWrapper_1r377_17 > * { flex: 1 0 auto; } /* the page content fills the space, so the card stays centred */
+._routesWrapper_1fpff_17 > * { flex: 1 0 auto; } /* the page content fills the space, so the card stays centred */
 
 
-/* ─── Wallet history ─────────────────────────────────────────────────────────── */
-._historyButton_1r377_26 {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    border: none;
-    background: transparent;
-    color: rgba(255, 255, 255, 0.4);
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.15s;
-    flex-shrink: 0;
-    padding: 0;
-}
-
-._historyButton_1r377_26:hover {
-    background: rgba(255, 255, 255, 0.15);
-    color: white;
-}
-
-._historyPanel_1r377_47 {
-    position: absolute;
-    top: calc(100% + 10px);
-    right: 0;
-    width: 300px;
-    max-height: 420px;
-    display: flex;
-    flex-direction: column;
-    background: rgba(20, 25, 40, 0.92);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 16px;
-    overflow: hidden;
-    z-index: 50;
-}
-
-._historyHeader_1r377_64 {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px 14px;
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: rgba(255, 255, 255, 0.7);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    flex-shrink: 0;
-}
-
-._historyClear_1r377_78 {
-    background: none;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 6px;
-    color: rgba(255, 255, 255, 0.55);
-    font-size: 10px;
-    font-weight: 600;
-    padding: 3px 8px;
-    cursor: pointer;
-    transition: all 0.15s;
-    text-transform: none;
-    letter-spacing: 0;
-}
-
-._historyClear_1r377_78:hover {
-    border-color: rgba(255, 255, 255, 0.5);
-    color: white;
-}
-
-._historyList_1r377_97 {
-    overflow-y: auto;
-    flex: 1;
-    padding: 8px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-._historyEmpty_1r377_106 {
-    padding: 20px;
-    text-align: center;
-    font-size: 12px;
-    color: rgba(255, 255, 255, 0.4);
-    margin: 0;
-}
-
-._historyEntry_1r377_114 {
-    background: rgba(255, 255, 255, 0.07);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    padding: 10px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-._historyEntryCurrent_1r377_124 {
-    border-color: rgba(255, 255, 255, 0.28);
-    background: rgba(255, 255, 255, 0.12);
-}
-
-._historyEntryDate_1r377_129 {
-    font-size: 10px;
-    color: rgba(255, 255, 255, 0.45);
-    margin-bottom: 2px;
-}
-
-._historyEntryRow_1r377_135 {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-}
-
-._historyEntryLabel_1r377_141 {
-    font-size: 9px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-    color: rgba(255, 255, 255, 0.4);
-    width: 56px;
-    flex-shrink: 0;
-}
-
-._historyEntryValue_1r377_151 {
-    font-size: 10px;
-    font-family: 'Menlo', 'Courier New', monospace;
-    color: rgba(255, 255, 255, 0.8);
-    flex: 1;
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-._content_1r377_162 {
+._content_1fpff_25 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -844,7 +715,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 /* ─── Title ──────────────────────────────────────────────────────────────────── */
-._titleWrapper_1r377_173 {
+._titleWrapper_1fpff_36 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -855,14 +726,14 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     z-index: 1;
 }
 
-._titleMeltdown_1r377_184 {
+._titleMeltdown_1fpff_47 {
     display: block;
     width: 100%;
     height: auto;
 }
 
 /* ─── Glass card ─────────────────────────────────────────────────────────────── */
-._card_1r377_191 {
+._card_1fpff_54 {
     background: rgba(255, 255, 255, 0.18);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
@@ -877,7 +748,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 /* ─── Confirm dialog ─────────────────────────────────────────────────────────── */
-._dialogOverlay_1r377_206 {
+._dialogOverlay_1fpff_69 {
     position: fixed;
     inset: 0;
     background: rgba(0, 0, 0, 0.5);
@@ -891,7 +762,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     box-sizing: border-box;
 }
 
-._dialog_1r377_206 {
+._dialog_1fpff_69 {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
     background: rgba(10, 18, 40, 0.97);
     backdrop-filter: blur(32px);
@@ -907,13 +778,13 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
 }
 
-._dialogHeader_1r377_236 {
+._dialogHeader_1fpff_99 {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-._dialogIcon_1r377_242 {
+._dialogIcon_1fpff_105 {
     width: 30px;
     height: 30px;
     border-radius: 8px;
@@ -926,7 +797,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     color: rgb(251, 181, 60);
 }
 
-._dialogTitle_1r377_255 {
+._dialogTitle_1fpff_118 {
     margin: 0;
     font-size: 15px;
     font-weight: 600;
@@ -935,7 +806,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     line-height: 1.3;
 }
 
-._dialogBody_1r377_264 {
+._dialogBody_1fpff_127 {
     margin: 0;
     font-size: 13px;
     font-weight: 400;
@@ -944,14 +815,14 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     padding-left: 40px;
 }
 
-._dialogButtons_1r377_273 {
+._dialogButtons_1fpff_136 {
     display: flex;
     gap: 7px;
     justify-content: flex-end;
     padding-top: 6px;
 }
 
-._dialogCancel_1r377_280 {
+._dialogCancel_1fpff_143 {
     font-family: inherit;
     padding: 7px 15px;
     font-size: 13px;
@@ -964,13 +835,13 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     transition: all 0.15s;
 }
 
-._dialogCancel_1r377_280:hover {
+._dialogCancel_1fpff_143:hover {
     background: rgba(255, 255, 255, 0.12);
     border-color: rgba(255, 255, 255, 0.3);
     color: rgba(255, 255, 255, 0.85);
 }
 
-._dialogConfirm_1r377_299 {
+._dialogConfirm_1fpff_162 {
     font-family: inherit;
     padding: 7px 15px;
     font-size: 13px;
@@ -985,17 +856,17 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     box-shadow: 0 2px 10px rgba(211, 92, 161, 0.35);
 }
 
-._dialogConfirm_1r377_299:hover {
+._dialogConfirm_1fpff_162:hover {
     opacity: 0.88;
     transform: translateY(-1px);
 }
 
-._dialogConfirm_1r377_299:active {
+._dialogConfirm_1fpff_162:active {
     transform: translateY(0);
 }
 
 /* ─── Network selector ───────────────────────────────────────────────────────── */
-._networkSelector_1r377_324 {
+._networkSelector_1fpff_187 {
     display: flex;
     gap: 6px;
     justify-content: center;
@@ -1005,7 +876,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     padding: 5px;
 }
 
-._networkButton_1r377_334 {
+._networkButton_1fpff_197 {
     flex: 1;
     padding: 6px 0;
     font-size: 12px;
@@ -1019,30 +890,23 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     letter-spacing: 0.3px;
 }
 
-._networkButton_1r377_334:hover {
+._networkButton_1fpff_197:hover {
     color: white;
     background: rgba(255, 255, 255, 0.1);
 }
 
-._networkButtonActive_1r377_353 {
+._networkButtonActive_1fpff_216 {
     background: rgba(255, 255, 255, 0.22);
     color: white;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
 }
 
 /* ─── Wallet details ─────────────────────────────────────────────────────────── */
-._walletSection_1r377_360 {
+._walletSection_1fpff_223 {
     position: relative;
 }
 
-._walletHistoryCard_1r377_364 {
-    position: absolute;
-    top: -6px;
-    right: -6px;
-    z-index: 10;
-}
-
-._walletDetails_1r377_371 {
+._walletDetails_1fpff_227 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1052,7 +916,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     padding-top: 4px;
 }
 
-._detailLabel_1r377_381 {
+._detailLabel_1fpff_237 {
     font-size: 10px;
     font-weight: 700;
     text-transform: uppercase;
@@ -1060,20 +924,20 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     color: rgba(255, 255, 255, 0.5);
 }
 
-._detailRow_1r377_389 {
+._detailRow_1fpff_245 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
 }
 
-._detailValue_1r377_396 {
+._detailValue_1fpff_252 {
     color: rgba(255, 255, 255, 0.85);
     font-size: 11px;
     font-family: 'Menlo', 'Courier New', monospace;
 }
 
-._walletWarning_1r377_402 {
+._walletWarning_1fpff_258 {
     margin: 6px 0 0 0;
     padding: 6px 10px;
     font-size: 10px;
@@ -1085,7 +949,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     border-radius: 8px;
 }
 
-._copyButton_1r377_414 {
+._copyButton_1fpff_270 {
     background: none;
     border: none;
     color: rgba(255, 255, 255, 0.45);
@@ -1097,12 +961,12 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     transition: color 0.15s;
 }
 
-._copyButton_1r377_414:hover {
+._copyButton_1fpff_270:hover {
     color: white;
 }
 
 /* ─── Inner glass card ───────────────────────────────────────────────────────── */
-._innerCard_1r377_431 {
+._innerCard_1fpff_287 {
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 14px;
@@ -1110,7 +974,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     text-align: center;
 }
 
-._innerLabel_1r377_439 {
+._innerLabel_1fpff_295 {
     margin: 0 0 3px 0;
     font-size: 10px;
     font-weight: 700;
@@ -1119,7 +983,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     color: rgba(255, 255, 255, 0.55);
 }
 
-._balanceAmount_1r377_448 {
+._balanceAmount_1fpff_304 {
     margin: 0;
     font-family: 'Menlo', 'Courier New', monospace;
     font-size: 26px;
@@ -1128,7 +992,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 /* ─── Buttons ────────────────────────────────────────────────────────────────── */
-._amountRow_1r377_457 {
+._amountRow_1fpff_313 {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -1136,7 +1000,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     gap: 6px;
 }
 
-@keyframes _slideToCenter_1r377_1 {
+@keyframes _slideToCenter_1fpff_1 {
     from {
         transform: translateX(144px);
     }
@@ -1145,11 +1009,11 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     }
 }
 
-._withdrawCentered_1r377_474 {
-    animation: _slideToCenter_1r377_1 0.4s cubic-bezier(0.25, 1, 0.5, 1) both;
+._withdrawCentered_1fpff_330 {
+    animation: _slideToCenter_1fpff_1 0.4s cubic-bezier(0.25, 1, 0.5, 1) both;
 }
 
-._amountButton_1r377_478 {
+._amountButton_1fpff_334 {
     font-size: 12px;
     font-weight: 600;
     padding: 5px 11px;
@@ -1161,18 +1025,18 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     transition: all 0.15s;
 }
 
-._amountButton_1r377_478:hover:not(:disabled) {
+._amountButton_1fpff_334:hover:not(:disabled) {
     background: rgba(255, 255, 255, 0.28);
     border-color: rgba(255, 255, 255, 0.8);
 }
 
-._amountButton_1r377_478:disabled {
+._amountButton_1fpff_334:disabled {
     opacity: 0.4;
     cursor: not-allowed;
 }
 
 
-._buttonRow_1r377_501 {
+._buttonRow_1fpff_357 {
     display: flex;
     gap: 8px;
     justify-content: center;
@@ -1180,14 +1044,14 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 
-._depositHint_1r377_509 {
+._depositHint_1fpff_365 {
     margin: 5px 0 0 0;
     font-size: 11px;
     color: rgba(255, 255, 255, 0.45);
     text-align: center;
 }
 
-._outlineButton_1r377_516 {
+._outlineButton_1fpff_372 {
     font-size: 14px;
     padding: 7px 18px;
     font-weight: 600;
@@ -1199,16 +1063,16 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     transition: background 0.15s;
 }
 
-._outlineButton_1r377_516:hover:not(:disabled) {
+._outlineButton_1fpff_372:hover:not(:disabled) {
     background: rgba(255, 255, 255, 0.15);
 }
 
-._outlineButton_1r377_516:disabled {
+._outlineButton_1fpff_372:disabled {
     opacity: 0.4;
     cursor: not-allowed;
 }
 
-._pinkOutlineButton_1r377_537 {
+._pinkOutlineButton_1fpff_393 {
     font-size: 14px;
     padding: 7px 18px;
     font-weight: 600;
@@ -1220,17 +1084,17 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     transition: background 0.15s;
 }
 
-._pinkOutlineButton_1r377_537:hover:not(:disabled) {
+._pinkOutlineButton_1fpff_393:hover:not(:disabled) {
     background: rgba(255, 255, 255, 1);
 }
 
-._pinkOutlineButton_1r377_537:disabled {
+._pinkOutlineButton_1fpff_393:disabled {
     opacity: 0.4;
     cursor: not-allowed;
 }
 
 /* ─── Status badge ───────────────────────────────────────────────────────────── */
-._statusBadge_1r377_559 {
+._statusBadge_1fpff_415 {
     padding: 10px 14px;
     border-radius: 12px;
     font-size: 13px;
@@ -1240,38 +1104,38 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     -webkit-backdrop-filter: blur(12px);
 }
 
-._severity_success_1r377_569 {
+._severity_success_1fpff_425 {
     background: rgba(22, 182, 80, 0.42);
     border: 1px solid rgba(74, 222, 128, 0.45);
     color: white;
 }
 
-._severity_error_1r377_575 {
+._severity_error_1fpff_431 {
     background: rgba(230, 34, 34, 0.484);
     border: 1px solid rgba(248, 113, 113, 0.45);
     color: white;
 }
 
-._severity_warning_1r377_581 {
+._severity_warning_1fpff_437 {
     background: rgba(225, 117, 21, 0.407);
     border: 1px solid rgba(251, 146, 60, 0.45);
     color: white;
 }
 
-._severity_info_1r377_587 {
+._severity_info_1fpff_443 {
     background: rgba(29, 78, 216, 0.3);
     border: 1px solid rgba(147, 197, 253, 0.50);
     color: white;
 }
 
-._severity_yellow_1r377_593 {
+._severity_yellow_1fpff_449 {
     background: rgba(255, 151, 6, 0.3);
     border: 1px solid rgba(250, 204, 21, 0.45);
     color: white;
 }
 
 /* ─── Blast button ───────────────────────────────────────────────────────────── */
-@keyframes _blastPulse_1r377_1 {
+@keyframes _blastPulse_1fpff_1 {
     0%, 100% {
         box-shadow: 0 4px 24px rgba(211, 92, 161, 0.5);
     }
@@ -1282,7 +1146,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 
-._actionContainer_1r377_611 {
+._actionContainer_1fpff_467 {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1290,7 +1154,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     margin: 8px 0;
 }
 
-._lockButton_1r377_619 {
+._lockButton_1fpff_475 {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1305,24 +1169,24 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     flex-shrink: 0;
 }
 
-._lockButton_1r377_619:hover {
+._lockButton_1fpff_475:hover {
     background: rgba(255, 255, 255, 0.22);
     color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 
-._lockButtonActive_1r377_640 {
+._lockButtonActive_1fpff_496 {
     background: rgba(255, 255, 255, 0.22);
     border-color: rgba(255, 255, 255, 0.8);
     color: white;
 }
 
-._lockButtonActive_1r377_640:hover {
+._lockButtonActive_1fpff_496:hover {
     background: rgba(255, 255, 255, 0.32);
     color: white;
 }
 
-._spamButton_1r377_651 {
+._spamButton_1fpff_507 {
     user-select: none;
     -webkit-user-select: none;
     flex: 1;
@@ -1338,7 +1202,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     overflow: hidden;
 }
 
-@keyframes _shine_1r377_1 {
+@keyframes _shine_1fpff_1 {
     0% {
         transform: translateX(-100%) skewX(-20deg);
     }
@@ -1348,8 +1212,8 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     }
 }
 
-._spamButtonReady_1r377_677::after,
-._spamButtonActive_1r377_678::after {
+._spamButtonReady_1fpff_533::after,
+._spamButtonActive_1fpff_534::after {
     content: '';
     position: absolute;
     top: 0;
@@ -1357,27 +1221,27 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     width: 35%;
     height: 100%;
     background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-    animation: _shine_1r377_1 2.2s ease-in-out infinite;
+    animation: _shine_1fpff_1 2.2s ease-in-out infinite;
 }
 
-._spamButtonReady_1r377_677 {
+._spamButtonReady_1fpff_533 {
     background: linear-gradient(135deg, #ef8ac5, #d35ca1);
     color: white;
     box-shadow: 0 4px 20px rgba(211, 92, 161, 0.45);
     transition: box-shadow 0.15s;
 }
 
-._spamButtonReady_1r377_677:hover {
+._spamButtonReady_1fpff_533:hover {
     box-shadow: 0 4px 30px rgba(211, 92, 161, 0.65);
 }
 
-._spamButtonActive_1r377_678 {
+._spamButtonActive_1fpff_534 {
     background: linear-gradient(135deg, #ef8ac5, #be468c);
     color: white;
-    animation: _blastPulse_1r377_1 1.4s ease-in-out infinite;
+    animation: _blastPulse_1fpff_1 1.4s ease-in-out infinite;
 }
 
-._spamButtonDisabled_1r377_706 {
+._spamButtonDisabled_1fpff_562 {
     background: rgba(255, 255, 255, 0.18);
     color: rgba(255, 255, 255, 0.4);
     cursor: not-allowed;
@@ -1385,7 +1249,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 /* ─── Stats row ──────────────────────────────────────────────────────────────── */
-._statsRow_1r377_714 {
+._statsRow_1fpff_570 {
     display: flex;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -1393,18 +1257,18 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     overflow: hidden;
 }
 
-._statCell_1r377_722 {
+._statCell_1fpff_578 {
     flex: 1;
     padding: 10px 6px;
     text-align: center;
     border-right: 1px solid rgba(255, 255, 255, 0.15);
 }
 
-._statCell_1r377_722:last-child {
+._statCell_1fpff_578:last-child {
     border-right: none;
 }
 
-._statLabel_1r377_733 {
+._statLabel_1fpff_589 {
     margin: 0 0 2px 0;
     font-size: 9px;
     font-weight: 700;
@@ -1413,7 +1277,7 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
     color: rgba(255, 255, 255, 0.55);
 }
 
-._statValue_1r377_742 {
+._statValue_1fpff_598 {
     margin: 0;
     font-size: 20px;
     font-weight: 700;
@@ -1422,21 +1286,273 @@ html { background: rgb(0, 174, 255); } /* overscroll at the bottom shows the pag
 }
 
 /* ── Creamies Kiosk look (inner fields and network slider a bit lighter than the Kiosk): blue sky, softer glass, dark-blue inner fields, pink active pill ── */
-._container_1r377_5 { background: linear-gradient(180deg, #13519b, #2f9ff0); background-attachment: fixed; }
-._card_1r377_191 { background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .26); border-radius: 18px; box-shadow: 0 10px 30px rgba(4, 30, 70, .22); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-._networkSelector_1r377_324 { padding: 4px; gap: 2px; border-radius: 999px; background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .16); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .15); }
-._networkButton_1r377_334 { border-radius: 999px; color: rgba(255, 255, 255, .78); font-weight: 600; }
-._networkButton_1r377_334:hover { background: rgba(255, 255, 255, .08); }
-._networkButtonActive_1r377_353, ._networkButtonActive_1r377_353:hover { background: #e675b7; color: #fff; box-shadow: 0 2px 8px rgba(194, 67, 141, .35); }
-._innerCard_1r377_431, ._statsRow_1r377_714 { background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .18); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
-._amountButton_1r377_478 { border: 1px solid rgba(255, 255, 255, .45); background: rgba(255, 255, 255, .14); }
-._amountButton_1r377_478:hover:not(:disabled) { background: rgba(255, 255, 255, .22); }
-._historyPanel_1r377_47, ._dialog_1r377_206 { background: #1a5fae; border: 1px solid rgba(255, 255, 255, .45); box-shadow: 0 14px 36px rgba(2, 20, 50, .45); }
-._dialogOverlay_1r377_206 { background: rgba(6, 34, 70, .62); }
+._container_1fpff_5 { background: linear-gradient(180deg, #13519b, #2f9ff0); background-attachment: fixed; }
+._card_1fpff_54 { background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .26); border-radius: 18px; box-shadow: 0 10px 30px rgba(4, 30, 70, .22); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+._networkSelector_1fpff_187 { padding: 4px; gap: 2px; border-radius: 999px; background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .16); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .15); }
+._networkButton_1fpff_197 { border-radius: 999px; color: rgba(255, 255, 255, .78); font-weight: 600; }
+._networkButton_1fpff_197:hover { background: rgba(255, 255, 255, .08); }
+._networkButtonActive_1fpff_216, ._networkButtonActive_1fpff_216:hover { background: #e675b7; color: #fff; box-shadow: 0 2px 8px rgba(194, 67, 141, .35); }
+._innerCard_1fpff_287, ._statsRow_1fpff_570 { background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .18); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+._amountButton_1fpff_334 { border: 1px solid rgba(255, 255, 255, .45); background: rgba(255, 255, 255, .14); }
+._amountButton_1fpff_334:hover:not(:disabled) { background: rgba(255, 255, 255, .22); }
+._dialog_1fpff_69 { background: #1a5fae; border: 1px solid rgba(255, 255, 255, .45); box-shadow: 0 14px 36px rgba(2, 20, 50, .45); }
+._dialogOverlay_1fpff_69 { background: rgba(6, 34, 70, .62); }
 
-._networkButton_1r377_334:disabled, ._networkButton_1r377_334:disabled:hover { opacity: .4; cursor: not-allowed; background: transparent; }
+._networkButton_1fpff_197:disabled, ._networkButton_1fpff_197:disabled:hover { opacity: .4; cursor: not-allowed; background: transparent; }
 
 /* Keep the last content clear of the floating footer */
-._routesWrapper_1r377_17 {
+._routesWrapper_1fpff_17 {
     padding-bottom: 56px;
 }
+
+/* ─── Wide page like the validator (no single centred card): live TPS on top, engine and wallet below ─── */
+._page_1fpff_627 {
+    flex: 1 0 auto;
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 18px 20px 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+._page_1fpff_627 ._card_1fpff_54 { max-width: none; padding: 18px; gap: 14px; border-radius: 20px; }
+._columns_1fpff_639 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+@media (max-width: 720px) { ._columns_1fpff_639 { grid-template-columns: 1fr; } }
+._cardHead_1fpff_641 { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: -4px -4px -4px 0; }
+._cardTitle_1fpff_642 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -.005em; }
+._page_1fpff_627 ._actionContainer_1fpff_467 { margin: 2px 0; }
+._page_1fpff_627 ._spamButton_1fpff_507 { flex: 1; }
+._page_1fpff_627 ._statValue_1fpff_598 { font-size: 26px; }
+._page_1fpff_627 ._statCell_1fpff_578 { padding: 12px 6px; }
+
+
+/* Live TPS chart */
+._chartBox_1fpff_650 { padding: 12px 14px 8px; border-radius: 14px; background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .18); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+._chartTop_1fpff_651 { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; min-height: 20px; }
+._chartLegend_1fpff_652 { display: inline-flex; gap: 14px; font-size: 10px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: rgba(255, 255, 255, .74); }
+._chartLegend_1fpff_652 > span { display: inline-flex; align-items: center; gap: 6px; }
+._chartLegend_1fpff_652 i { width: 14px; height: 3px; border-radius: 2px; }
+._legendNet_1fpff_655 { background: #f59ccf; }
+._legendMine_1fpff_656 { background: #fff; }
+._chartRead_1fpff_657 { font-size: 12px; color: rgba(255, 255, 255, .74); font-variant-numeric: tabular-nums; }
+._chartRead_1fpff_657 b { color: #fff; }
+._liveBadge_1fpff_659 { display: inline-flex; align-items: center; gap: 5px; font-size: 9px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: #86efac; }
+._liveBadge_1fpff_659 i { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; animation: _md-pulse_1fpff_1 1.6s ease-out infinite; }
+._chartPlot_1fpff_661 { position: relative; height: 150px; margin-top: 10px; }
+._axisTop_1fpff_662 { position: absolute; left: 0; top: -2px; font-size: 10px; color: rgba(255, 255, 255, .55); font-variant-numeric: tabular-nums; pointer-events: none; }
+._chartSvg_1fpff_663 { display: block; width: 100%; height: 100%; overflow: visible; clip-path: inset(-8px 0); /* Chrome draws a perfectly flat line past the edges */ cursor: crosshair; touch-action: pan-y; }
+._chartGrid_1fpff_664 { stroke: rgba(255, 255, 255, .12); stroke-width: 1; stroke-dasharray: 3 3; }
+._chartNet_1fpff_665 { fill: none; stroke: #f59ccf; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+._chartMine_1fpff_666 { fill: none; stroke: #fff; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+._chartCross_1fpff_667 { stroke: rgba(255, 255, 255, .55); stroke-width: 1; }
+._chartDots_1fpff_668 { position: absolute; inset: 0; pointer-events: none; }
+._dot_1fpff_669 { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; }
+._dotNet_1fpff_670 { background: #f59ccf; box-shadow: 0 0 0 2px rgba(255, 255, 255, .9); }
+._dotMine_1fpff_671 { background: #fff; box-shadow: 0 0 0 2px #f59ccf; }
+._dotLive_1fpff_672::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid #f59ccf; animation: _md-ring_1fpff_1 1.6s ease-out infinite; }
+._chartAxis_1fpff_673 { display: flex; justify-content: space-between; margin-top: 6px; font-size: 11px; color: rgba(255, 255, 255, .55); font-variant-numeric: tabular-nums; }
+@keyframes _md-pulse_1fpff_1 { 0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, .6); } 100% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); } }
+@keyframes _md-ring_1fpff_1 { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { ._liveBadge_1fpff_659 i, ._dotLive_1fpff_672::after { animation: none; } }
+
+/* Header reads "IOTA | Meltdown": the name as plain text before the Meltdown logo, divider between */
+._container_1fpff_5 .cr-brand span { order: -1; padding-left: 0; border-left: 0; padding-right: 14px; border-right: 1px solid rgba(255, 255, 255, .45); }
+._container_1fpff_5 .cr-brand img { top: calc(var(--logo-h) * .134 - 3px); } /* the drips pull the logo down optically: letters level with "IOTA" */
+/* The wallet is kept now: the note is information, no longer an alarm */
+._walletWarning_1fpff_258 { color: rgba(255, 255, 255, .78); background: rgba(8, 40, 82, .08); border-color: rgba(255, 255, 255, .18); }
+
+/* Chart loading state: spinner until the TPS history is in */
+._chartLoading_1fpff_685 { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 13px; font-weight: 600; color: rgba(255, 255, 255, .74); }
+._spinner_1fpff_686 { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .25); border-top-color: #f59ccf; animation: _md-spin_1fpff_1 .8s linear infinite; }
+@keyframes _md-spin_1fpff_1 { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { ._spinner_1fpff_686 { animation-duration: 2.4s; } }
+
+/* ─── Redesign: one control card (live TPS + engine) and a slim wallet strip ─── */
+._hero_1fpff_691 { gap: 16px; }
+._heroTop_1fpff_692 { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+._heroMain_1fpff_693 { display: flex; flex-direction: column; gap: 2px; }
+._heroLabel_1fpff_694 { display: inline-flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: rgba(255, 255, 255, .74); }
+._heroValue_1fpff_695 { font-size: 52px; font-weight: 700; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+._heroStats_1fpff_696 { display: flex; gap: 28px; padding-bottom: 4px; }
+._heroStats_1fpff_696 > div { display: flex; flex-direction: column; gap: 2px; align-items: flex-end; }
+._heroStats_1fpff_696 b { font-size: 24px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+
+._controls_1fpff_700 { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: stretch; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .16); }
+._fuel_1fpff_701 { display: flex; flex-direction: column; gap: 6px; }
+._fuelValue_1fpff_702 { font-size: 28px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+._fuelValue_1fpff_702 small { font-size: 13px; font-weight: 600; color: rgba(255, 255, 255, .74); letter-spacing: 0; }
+._fuel_1fpff_701 ._amountRow_1fpff_313 { justify-content: flex-start; margin-top: 4px; }
+._withdrawButton_1fpff_705 { margin-left: auto; }
+._fire_1fpff_706 { display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+._fire_1fpff_706 ._actionContainer_1fpff_467 { margin: 0; }
+._fire_1fpff_706 ._spamButton_1fpff_507 { flex: 1; padding: 20px 0; font-size: 18px; }
+._statusLine_1fpff_709 { padding: 7px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; text-align: center; }
+
+._walletStrip_1fpff_711 { gap: 12px; }
+._walletHead_1fpff_712 { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+._walletHeadRight_1fpff_713 { display: flex; align-items: center; gap: 6px; }
+._walletHeadRight_1fpff_713 ._networkSelector_1fpff_187 { min-width: 260px; }
+._walletKeys_1fpff_715 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+._keyField_1fpff_716 { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 12px; background: rgba(8, 40, 82, .08); border: 1px solid rgba(255, 255, 255, .18); min-width: 0; }
+._keyField_1fpff_716 ._detailRow_1fpff_245 { justify-content: space-between; }
+._keyField_1fpff_716 ._detailValue_1fpff_252 { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+._walletNote_1fpff_719 { margin: 0; font-size: 12px; line-height: 1.45; color: rgba(255, 255, 255, .62); }
+
+@media (max-width: 720px) {
+  ._controls_1fpff_700 { grid-template-columns: 1fr; }
+  ._walletKeys_1fpff_715 { grid-template-columns: 1fr; }
+  ._walletHeadRight_1fpff_713 { width: 100%; }
+  ._walletHeadRight_1fpff_713 ._networkSelector_1fpff_187 { flex: 1; min-width: 0; }
+}
+@media (max-width: 480px) {
+  ._heroValue_1fpff_695 { font-size: 44px; }
+  ._heroStats_1fpff_696 { gap: 18px; }
+  ._heroStats_1fpff_696 b { font-size: 20px; }
+}
+@media (max-width: 480px) { /* phones: top-up buttons fill the row, Withdraw gets its own full-width row */
+  ._fuel_1fpff_701 ._amountRow_1fpff_313 button { flex: 1; }
+  ._withdrawButton_1fpff_705 { margin-left: 0; flex-basis: 100% !important; }
+}
+
+/* ─── Controls v2: amount picker + one load button, withdraw as a quiet link, big meltdown button ─── */
+._fuelHead_1fpff_738 { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+._linkButton_1fpff_739 { border: 0; background: none; padding: 2px 0; font: inherit; font-size: 12px; font-weight: 600; color: rgba(255, 255, 255, .85); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, .4); cursor: pointer; }
+._linkButton_1fpff_739:hover:not(:disabled) { color: #fff; text-decoration-color: #fff; }
+._linkButton_1fpff_739:disabled { opacity: .4; cursor: not-allowed; }
+._topUp_1fpff_742 { display: flex; gap: 8px; margin-top: 8px; }
+._amountPicker_1fpff_743 { display: flex; flex: 1; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(8, 40, 82, .14); border: 1px solid rgba(255, 255, 255, .16); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .15); }
+._amountPicker_1fpff_743 button { flex: 1; border: 0; border-radius: 999px; background: transparent; color: rgba(255, 255, 255, .74); font: inherit; font-size: 13px; font-weight: 600; padding: 7px 0; cursor: pointer; font-variant-numeric: tabular-nums; transition: color .15s, background .15s; }
+._amountPicker_1fpff_743 button:hover:not(._amountOn_1fpff_745) { color: #fff; background: rgba(255, 255, 255, .08); }
+._amountPicker_1fpff_743 ._amountOn_1fpff_745 { background: rgba(255, 255, 255, .9); color: #c2438d; }
+._loadButton_1fpff_747 { flex: 0 0 auto; border: 1px solid rgba(255, 255, 255, .5); border-radius: 999px; background: rgba(255, 255, 255, .16); color: #fff; font: inherit; font-size: 13px; font-weight: 700; padding: 0 16px; cursor: pointer; white-space: nowrap; transition: background .15s; }
+._loadButton_1fpff_747:hover:not(:disabled) { background: rgba(255, 255, 255, .26); }
+._loadButton_1fpff_747:disabled { opacity: .4; cursor: not-allowed; }
+
+._meltButton_1fpff_751 { position: relative; overflow: hidden; display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 22px 14px 14px; border: 0; border-radius: 20px; color: #fff; font: inherit; text-align: left; cursor: pointer; user-select: none; -webkit-user-select: none; transition: transform .1s, box-shadow .2s; }
+._meltButton_1fpff_751:active:not(:disabled) { transform: scale(.985); }
+._meltIcon_1fpff_753 { flex: 0 0 auto; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: rgba(255, 255, 255, .22); }
+._meltText_1fpff_754 { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+._meltText_1fpff_754 b { font-size: 19px; font-weight: 800; letter-spacing: .04em; }
+._meltText_1fpff_754 small { font-size: 12px; font-weight: 500; opacity: .85; }
+._meltReady_1fpff_757 { background: linear-gradient(135deg, #f08fc8, #d1559c); box-shadow: 0 6px 22px rgba(211, 92, 161, .45), inset 0 1px 0 rgba(255, 255, 255, .3); }
+._meltReady_1fpff_757:hover { box-shadow: 0 8px 30px rgba(211, 92, 161, .6), inset 0 1px 0 rgba(255, 255, 255, .3); }
+._meltReady_1fpff_757::after, ._meltActive_1fpff_759::after { content: ""; position: absolute; top: 0; left: 0; width: 35%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .35), transparent); animation: _shine_1fpff_1 2.2s ease-in-out infinite; pointer-events: none; }
+._meltActive_1fpff_759 { background: linear-gradient(135deg, #ff7a59, #e0367e); box-shadow: 0 6px 26px rgba(224, 54, 126, .55); animation: _meltGlow_1fpff_1 1.2s ease-in-out infinite; }
+._meltActive_1fpff_759 ._meltIcon_1fpff_753 { background: rgba(255, 255, 255, .28); }
+._meltOff_1fpff_762 { background: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .45); cursor: not-allowed; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16); }
+._meltOff_1fpff_762 ._meltIcon_1fpff_753 { background: rgba(255, 255, 255, .08); }
+@keyframes _meltGlow_1fpff_1 { 0%, 100% { box-shadow: 0 6px 22px rgba(224, 54, 126, .45); } 50% { box-shadow: 0 6px 38px rgba(255, 122, 89, .75); } }
+@media (prefers-reduced-motion: reduce) { ._meltReady_1fpff_757::after, ._meltActive_1fpff_759::after, ._meltActive_1fpff_759 { animation: none; } }
+._loadButton_1fpff_747 { display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+._loadButton_1fpff_747 svg { flex: 0 0 auto; }
+._loadText_1fpff_768 { display: inline-grid; justify-items: center; }
+._loadLabel_1fpff_769, ._loadSizer_1fpff_769 { grid-area: 1 / 1; }
+._loadSizer_1fpff_769 { visibility: hidden; }
+._linkButton_1fpff_739 { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; }
+._linkButton_1fpff_739 span { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, .4); }
+._linkButton_1fpff_739:hover:not(:disabled) span { text-decoration-color: #fff; }
+
+/* Narrow headers: "IOTA |" only where it fits next to both buttons; the logo shrinks instead of running over them */
+@media (max-width: 560px) {
+  ._container_1fpff_5 .cr-brand span { display: none; }
+}
+._container_1fpff_5 .cr-brand { min-width: 0; }
+._container_1fpff_5 .cr-brand img { max-width: 100%; height: auto; max-height: var(--logo-h); }
+
+/* Status line in the page's own palette: glass pill, a spinner while waiting for the network; only good/bad news gets a tinted fill
+   (green and red as on the validator status chips), the meltdown itself is pink. No yellow. */
+._statusLine_1fpff_709 { display: flex; align-items: center; justify-content: center; gap: 8px; color: #fff; background: rgba(8, 40, 82, .14); border: 1px solid rgba(255, 255, 255, .2); }
+._statusLine_1fpff_709._severity_yellow_1fpff_449 { background: rgba(8, 40, 82, .14); border-color: rgba(255, 255, 255, .2); }  /* hint: neutral */
+._statusLine_1fpff_709._severity_info_1fpff_443 { background: rgba(8, 40, 82, .14); border-color: rgba(147, 197, 253, .45); } /* in progress: light blue */
+._statusLine_1fpff_709._severity_warning_1fpff_437 { background: rgba(8, 40, 82, .14); border-color: rgba(253, 186, 116, .5); } /* retry: soft peach */
+._statusLine_1fpff_709._severity_success_1fpff_425 { background: rgba(22, 182, 80, .38); border-color: rgba(74, 222, 128, .45); }
+._statusLine_1fpff_709._severity_error_1fpff_431 { background: rgba(225, 55, 70, .55); border-color: rgba(252, 165, 165, .55); }
+._statusLine_1fpff_709._severity_hot_1fpff_790 { background: rgba(232, 108, 178, .72); border-color: rgba(251, 181, 222, .7); } /* meltdown running */
+._statusSpinner_1fpff_791 { flex: 0 0 auto; width: 12px; height: 12px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .3); border-top-color: #fff; animation: _md-spin_1fpff_1 .8s linear infinite; }
+@media (prefers-reduced-motion: reduce) { ._statusSpinner_1fpff_791 { animation-duration: 2.4s; } }
+
+/* "Advanced": own RPC address */
+._advanced_1fpff_795 { border-top: 1px solid rgba(255, 255, 255, .16); padding-top: 10px; }
+._advanced_1fpff_795 summary { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, .85); list-style: none; user-select: none; }
+._advanced_1fpff_795 summary::-webkit-details-marker { display: none; }
+._advanced_1fpff_795 summary::before { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform .15s; margin-right: 2px; }
+._advanced_1fpff_795[open] summary::before { transform: rotate(45deg); }
+._advanced_1fpff_795[open] { display: flex; flex-direction: column; gap: 8px; }
+._ownBadge_1fpff_801 { padding: 2px 8px; border-radius: 999px; background: rgba(232, 108, 178, .72); font-size: 10px; letter-spacing: .4px; text-transform: uppercase; }
+._rpcRow_1fpff_802 { display: flex; gap: 8px; }
+._rpcInput_1fpff_803 { flex: 1; min-width: 0; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .25); background: rgba(8, 40, 82, .18); color: #fff; font: inherit; font-size: 13px; font-family: 'Menlo', 'Courier New', monospace; outline: none; }
+._rpcInput_1fpff_803::placeholder { color: rgba(255, 255, 255, .4); }
+._rpcInput_1fpff_803:focus { border-color: rgba(251, 181, 222, .8); box-shadow: 0 0 0 3px rgba(232, 108, 178, .25); }
+._rpcRow_1fpff_802 ._loadButton_1fpff_747 { padding: 0 18px; }
+._rpcHint_1fpff_807 { margin: 0; font-size: 12px; line-height: 1.45; color: rgba(255, 255, 255, .62); }
+._rpcError_1fpff_808 { color: #fecaca; }
+._inlineLink_1fpff_809 { border: 0; background: none; padding: 0; font: inherit; color: #fff; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+._inlineLink_1fpff_809:disabled { opacity: .4; cursor: not-allowed; }
+
+/* ─── Controls v3: two rows. Balance left, top-up right; meltdown button with the status beside it ─── */
+._controls_1fpff_700 { gap: 14px; }
+._fuel_1fpff_701 { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "head topup" "value topup"; column-gap: 28px; row-gap: 4px; align-items: end; }
+._fuelHead_1fpff_738 { grid-area: head; gap: 16px; justify-content: flex-start; }
+._fuelValue_1fpff_702 { grid-area: value; }
+._fuel_1fpff_701 ._topUp_1fpff_742 { grid-area: topup; margin-top: 0; align-self: end; max-width: 600px; justify-self: end; width: 100%; }
+._fuel_1fpff_701 ._amountPicker_1fpff_743 { min-width: 300px; }
+._fire_1fpff_706 { display: block; }
+._meltText_1fpff_754 small { display: flex; align-items: center; gap: 7px; }
+._meltOff_1fpff_762 ._meltText_1fpff_754 small { color: rgba(255, 255, 255, .9); opacity: 1; } /* the reason it is off must stay readable */
+._meltText_1fpff_754 small._meltStatus_success_1fpff_822 { color: #c9f7d8; opacity: 1; font-weight: 600; }
+._meltText_1fpff_754 small._meltStatus_error_1fpff_823 { color: #ffd4da; opacity: 1; font-weight: 600; }
+._meltText_1fpff_754 small._meltStatus_warning_1fpff_824 { color: #ffe2c4; opacity: 1; }
+._meltText_1fpff_754 ._statusSpinner_1fpff_791 { width: 10px; height: 10px; }
+@media (max-width: 760px) {
+  ._fuel_1fpff_701 { grid-template-columns: 1fr; grid-template-areas: "head" "value" "topup"; }
+  ._fuelHead_1fpff_738 { justify-content: space-between; }
+  ._fuel_1fpff_701 ._topUp_1fpff_742 { max-width: none; margin-top: 6px; }
+  ._fuel_1fpff_701 ._amountPicker_1fpff_743 { min-width: 0; }
+}
+/* Narrow phones: the picker gets the full width, the load button goes below it */
+@media (max-width: 520px) {
+  ._fuel_1fpff_701 ._topUp_1fpff_742 { flex-direction: column; }
+  ._fuel_1fpff_701 ._loadButton_1fpff_747 { padding: 11px 16px; display: flex; justify-content: center; align-items: center; gap: 8px; }
+}
+
+/* ─── Segmented controls (amount + network): one look, a white thumb that slides to the choice ─── */
+._segmented_1fpff_839 { --pad: 4px; --gap: 2px; position: relative; isolation: isolate; display: flex; gap: var(--gap); padding: var(--pad); border-radius: 999px; background: rgba(8, 40, 82, .16); border: 1px solid rgba(255, 255, 255, .18); box-shadow: inset 0 1px 3px rgba(0, 0, 0, .18); }
+._segmented_1fpff_839::before {
+  content: ""; position: absolute; z-index: -1; top: var(--pad); bottom: var(--pad);
+  width: calc((100% - 2 * var(--pad) - (var(--n) - 1) * var(--gap)) / var(--n));
+  left: calc(var(--pad) + var(--i) * ((100% - 2 * var(--pad) - (var(--n) - 1) * var(--gap)) / var(--n) + var(--gap)));
+  border-radius: 999px;
+  /* same pink as the meltdown button, so the accent colour means "your choice / action" everywhere */
+  background: linear-gradient(135deg, #f08fc8, #d1559c);
+  box-shadow: 0 3px 12px rgba(211, 92, 161, .45), inset 0 1px 0 rgba(255, 255, 255, .35), inset 0 -1px 0 rgba(120, 20, 80, .15);
+  transition: left .42s cubic-bezier(.34, 1.45, .5, 1);
+}
+._segmented_1fpff_839 > button { position: relative; flex: 1; border: 0; border-radius: 999px; background: transparent; color: rgba(255, 255, 255, .8); font: inherit; font-size: 13px; font-weight: 600; padding: 7px 0; cursor: pointer; font-variant-numeric: tabular-nums; transition: color .25s, transform .12s; }
+._segmented_1fpff_839 > button:hover:not(:disabled) { color: #fff; background: transparent; }
+._segmented_1fpff_839 > button:active:not(:disabled) { transform: scale(.94); }
+._segmented_1fpff_839 > ._amountOn_1fpff_745, ._segmented_1fpff_839 > ._networkButtonActive_1fpff_216, ._segmented_1fpff_839 > ._networkButtonActive_1fpff_216:hover { color: #fff; font-weight: 700; background: transparent; box-shadow: none; text-shadow: 0 1px 2px rgba(120, 20, 80, .3); }
+._segmented_1fpff_839 > button:disabled { opacity: .4; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { ._segmented_1fpff_839::before { transition: none; } }
+/* Melting thumb (GooThumb): the SVG draws thumb and drops behind the labels; drops may fall out below */
+._segmented_1fpff_839._gooOn_1fpff_857 { z-index: 2; }
+._segmented_1fpff_839._gooOn_1fpff_857::before { display: none; }
+._gooSvg_1fpff_859 { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: -1; pointer-events: none; }
+/* Drops under the meltdown button: the SVG lies behind the button and may spill below it */
+._fire_1fpff_706 { position: relative; isolation: isolate; }
+._meltDrips_1fpff_862 { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: -1; pointer-events: none; }
+._hero_1fpff_691 { position: relative; z-index: 1; } /* falling drops stay above the wallet card below */
+/* Network switch at the top right of the hero card, the own stats below it */
+._heroSide_1fpff_865 { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+._heroSide_1fpff_865 ._networkSelector_1fpff_187 { min-width: 270px; }
+@media (max-width: 720px) { /* narrow: switch on its own row on top, TPS left and own stats right below */
+  ._heroTop_1fpff_692 { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "net net" "main stats"; align-items: end; row-gap: 14px; }
+  ._heroSide_1fpff_865 { display: contents; }
+  ._heroSide_1fpff_865 ._networkSelector_1fpff_187 { grid-area: net; min-width: 0; }
+  ._heroMain_1fpff_693 { grid-area: main; }
+  ._heroSide_1fpff_865 ._heroStats_1fpff_696 { grid-area: stats; }
+}
+/* TPS not in yet: a spinner in place of the number, same line height so nothing jumps */
+._heroLoading_1fpff_875 { display: inline-flex; align-items: center; height: 1em; vertical-align: top; } /* top, not baseline: no extra line height */
+._heroLoading_1fpff_875 ._spinner_1fpff_686 { width: 26px; height: 26px; border-width: 3px; }
