@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "tsx --env-file=.env script.ts",
     "build": "tsc",
-    "start": "node dist/script.js"
+    "start": "node dist/script.js",
+    "summary": "node dist/summary.js"
   },
   "author": "iotacreamies",
   "license": "MIT",

@@ -223,6 +223,10 @@ export const executePayback = async (epochDir: string) => {
       if (didReceivePayback) {
         return;
       }
+      // Never pay the validator itself (also covers older epoch files)
+      if (delegation.address === validatorAddress) {
+        return;
+      }
       if (commission === 0) {
         delegationEntry.didReceivePayback = true;
         dirtyFiles.add(file);

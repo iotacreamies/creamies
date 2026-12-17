@@ -9,6 +9,7 @@ import {
 import { mkdir, readdir, readFile, writeFile } from "fs/promises";
 import { join } from "path";
 import type { EpochData } from "./types.js";
+import { validatorAddress } from "./const.js";
 
 const EPOCH_DIR = "./epoch";
 
@@ -101,8 +102,11 @@ async function run() {
         `Delegations with rewards in epoch ${epoch - 1}: ${eligibleDelegations.length}`,
       );
 
-      const delegationsWithNFTs = eligibleDelegations.filter((delegation) =>
-        owners.some((owner) => owner === delegation.address),
+      // The validator's own stake never gets a payback, even if it holds a Creamie
+      const delegationsWithNFTs = eligibleDelegations.filter(
+        (delegation) =>
+          delegation.address !== validatorAddress &&
+          owners.some((owner) => owner === delegation.address),
       );
       console.log(
         `${delegationsWithNFTs.length} of ${eligibleDelegations.length} delegators own one or more of the desired NFTs and are therefore eligible for commission payback`,

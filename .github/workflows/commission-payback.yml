@@ -22,9 +22,10 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm run start
+      - run: npm run summary
       - run: |
           git config --global user.name "iotacreamies[bot]"
           git config --global user.email "iotacreamies@proton.me"
-          git add epoch/
+          git add epoch/ summary.json
           git commit -m "Update epoch staking data" || echo "No changes to commit"
           git push
