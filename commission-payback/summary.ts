@@ -107,20 +107,28 @@ async function run() {
     perEpoch.push([epoch, data.epochCommission, paid, stakeOf.size]);
   }
 
-  const list = [...holders.values()].sort((a, b) => b.total - a.total);
+  const all = [...holders.values()].sort((a, b) => b.total - a.total);
+  // Addresses whose owners objected to being listed (privacy policy): left out of the
+  // holder list only; totals and the holder count still include them.
+  const hidden = new Set<string>(
+    await readFile("hidden.json", "utf8")
+      .then((t) => (JSON.parse(t) as string[]).map((a) => a.toLowerCase()))
+      .catch(() => []),
+  );
   const summary = {
     updated: new Date().toISOString(),
     firstEpoch: epochs[0] ?? null,
     lastEpoch: epochs[epochs.length - 1] ?? null,
-    totalPaid: list.reduce((s, h) => s + h.total, 0),
-    holders: list,
+    totalPaid: all.reduce((s, h) => s + h.total, 0),
+    holderCount: all.length,
+    holders: all.filter((h) => !hidden.has(h.address.toLowerCase())),
     epochs: perEpoch,
     /** [epoch, stake (nanos), APY %] */
     validator: await validatorHistory(),
   };
   await writeFile("summary.json", JSON.stringify(summary), "utf8");
   console.log(
-    `Saved summary.json: ${list.length} holders, ${(summary.totalPaid / 1e9).toFixed(2)} IOTA over ${epochs.length} epochs, ${summary.validator.length} epochs of validator history`,
+    `Saved summary.json: ${all.length} holders (${hidden.size} hidden), ${(summary.totalPaid / 1e9).toFixed(2)} IOTA over ${epochs.length} epochs, ${summary.validator.length} epochs of validator history`,
   );
 }
 
