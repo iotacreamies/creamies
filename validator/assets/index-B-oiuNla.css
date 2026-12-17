@@ -27824,22 +27824,8 @@ html { background: #2f9ff0; } /* overscroll at the bottom shows the page colour 
 .pb-found span { font-size: 10px; text-transform: uppercase; letter-spacing: .6px; color: var(--ink-2); font-weight: 700; }
 .pb-found b { font-size: 16px; font-variant-numeric: tabular-nums; }
 
-.pb-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-.pb-table th { text-align: left; font-size: 10px; font-weight: 700; letter-spacing: .7px; text-transform: uppercase; color: var(--ink-2); padding: 0 10px 8px; border-bottom: 1px solid var(--line); }
-.pb-table td { padding: 9px 10px; border-bottom: 1px solid rgba(255, 255, 255, .09); }
-.pb-table tbody tr:hover td { background: rgba(255, 255, 255, .06); }
-.pb-table .pb-num { text-align: right; font-variant-numeric: tabular-nums; }
-.pb-rank { width: 24px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.pb-strong { font-weight: 700; }
-.pb-addr { color: #fff; text-decoration: none; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
-.pb-addr:hover { text-decoration: underline; }
-.pb-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 700; font-size: 14px; color: #fff; }
-.pb-addr-sub { margin-left: 8px; font-size: 11px; color: var(--ink-3); }
 .pb-found-who { margin: 2px 0 0; display: flex; align-items: baseline; gap: 8px; font-size: 15px; }
 .pb-found-who span { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--ink-2); }
-.pb-row-hit td { background: rgba(230, 117, 183, .25) !important; }
-.pb-more { align-self: center; border: 1px solid var(--line); background: var(--field); color: #fff; font-family: inherit; font-size: 13px; font-weight: 600; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
-.pb-more:hover { background: rgba(255, 255, 255, .14); }
 .pb-note { margin: 0; font-size: 12px; color: var(--ink-3); text-align: center; }
 
 /* ── Small screens ── */
@@ -27854,8 +27840,6 @@ html { background: #2f9ff0; } /* overscroll at the bottom shows the page colour 
   .tiles-3 .tile-accent { grid-column: 1 / -1; }
   .tile { padding: 12px; }
   .tile-value { font-size: 21px; }
-  .pb-hide-sm { display: none; }
-  .pb-table td, .pb-table th { padding-left: 6px; padding-right: 6px; }
 }
 
 /* Header on top (shared AppHeader), legal pages scroll inside the full-height layout below it */
